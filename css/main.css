@@ -29,8 +29,36 @@ ul {
     padding: 0 15px;
     /* border: 1px solid red; */
 }
-
+.window:target {
+    visibility: visible;
+}
 /* базовое оформление */
+
+.window {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 99;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+}
+
+.modal {
+    max-width: 400px;
+    width: 100%;
+    max-height: 400px;
+    height: 100dvh;
+    background: #fff;
+    color: #000;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 0;
+}
 
 .nav {
     backdrop-filter: blur(34px);
